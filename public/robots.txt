@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vanshu6969v.github.io/dgr-media-website/sitemap.xml
