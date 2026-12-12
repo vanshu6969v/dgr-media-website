@@ -13,6 +13,6 @@ npm run dev
 
 The `main` branch automatically builds and deploys to GitHub Pages.
 
-Live site: https://dgrmedia.com/
+Live site: https://vanshu6969v.github.io/dgr-media-website/
 
 The free-audit form requires a public lead-routing endpoint. Set the `VITE_LEAD_ENDPOINT` GitHub Actions variable to enable submissions. Keep private CRM credentials on the server that receives the form.
